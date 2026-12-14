@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JK Deck</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet"><style>b,strong,th,h1,h2,h3{font-weight:600}h1,h2,h3{line-height:1.2}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet"><style>b,strong,th,h1,h2,h3{font-weight:600}h1,h2,h3{line-height:1.2}
 .lang{display:inline-flex;margin-left:16px;border:1px solid var(--line,#d8dbe2);border-radius:99px;overflow:hidden;font-size:12px;font-weight:600;vertical-align:middle}.lang a{padding:4px 8px;color:inherit;text-decoration:none;opacity:.55}.lang a.cur{background:#111;color:#fff;opacity:1}
 .mscreen{position:relative;aspect-ratio:772/380;background:#0d1322;border:8px solid #16181d;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(10,20,50,.07)}
 .mscreen i{position:absolute;box-sizing:border-box;padding:4px;font-style:normal;transform-origin:0 0;will-change:transform}.mscreen i.go{transition:transform .3s ease-out,opacity .2s ease-out}
@@ -52,7 +52,7 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:3px}[hidden]{displ
 @media(max-width:800px){.itabs{grid-template-columns:1fr 1fr}.isteps>li{grid-template-columns:1fr;gap:16px}.inst h1{font-size:32px}}
 
 
-:root{--line:#E3E5E8;--tile:#F2F3F5;--ink:#0B0C0E;--mute:#5C6068;--blue:#1F5BFF}body{font-family:'Noto Sans KR',sans-serif;background:#fff;color:var(--ink);font-size:16px}
+:root{--line:#E3E5E8;--tile:#F2F3F5;--ink:#0B0C0E;--mute:#5C6068;--blue:#1F5BFF}body{font-family:'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#fff;color:var(--ink);font-size:16px}
 .nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:8px max(24px,calc(50% - 620px))}.nav nav{margin-left:auto;gap:2px}.nav nav a{font-size:14px;font-weight:500;color:#33363C;border-radius:8px;padding:8px 12px}.nav nav a:hover{background:var(--tile)}.nav nav a.on{color:var(--blue)}.nav nav a[href="#download"]{background:var(--blue);color:#fff;margin-left:8px}
 .btn{background:var(--blue);color:#fff;border-radius:6px;font-size:15px;padding:12px 24px}
 h1,h2,h3{letter-spacing:-.02em}h2{font-size:36px;font-weight:600;line-height:1.25}
@@ -82,7 +82,7 @@ footer{padding:24px max(24px,calc(50% - 620px));border-top:1px solid var(--line)
 .scapps{background:var(--tile);border-radius:14px;padding:8px;display:grid;gap:2px;max-height:560px;overflow:auto}.scapps button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;cursor:pointer;font-size:15px;width:100%}.scapps button:hover{background:#E6E9ED}.scapps button[aria-selected=true]{background:#fff;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}.scapps button:focus-visible{outline:2px solid var(--blue)}.scapps i{width:12px;height:12px;border-radius:4px;flex:none}.scapps span{margin-left:auto;color:var(--mute);font-size:13px;font-weight:400}
 .sctab{background:var(--tile);border-radius:14px;padding:16px 20px 8px;min-width:0}.schead{display:flex;align-items:center;gap:12px;margin-bottom:8px}.scname{font-size:22px}.sccount{color:var(--mute);font-size:14px}.scq{margin-left:auto;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;font-size:14px;width:200px;background:#fff}
 .scrows{max-height:470px;overflow:auto}.scrows table{width:100%;border-collapse:collapse;font-size:15px}.scrows th{position:sticky;top:0;background:var(--tile);text-align:left;font-size:13px;color:var(--mute);font-weight:500;padding:8px 8px;border-bottom:1px solid var(--line)}.scrows td{padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:middle}.scrows td:first-child{font-weight:500;width:34%}
-kbd{display:inline-block;min-width:26px;text-align:center;font:500 13px/1 'Noto Sans KR',sans-serif;background:#fff;border:1px solid #D2D6DB;border-bottom-width:2px;border-radius:6px;padding:4px 8px;margin:1px 2px 1px 0}.kseq{color:var(--mute);margin:0 4px;font-size:12px}.knone{color:#9AA0A8;font-size:13px}
+kbd{display:inline-block;min-width:26px;text-align:center;font:500 13px/1 'IBM Plex Sans KR',sans-serif;background:#fff;border:1px solid #D2D6DB;border-bottom-width:2px;border-radius:6px;padding:4px 8px;margin:1px 2px 1px 0}.kseq{color:var(--mute);margin:0 4px;font-size:12px}.knone{color:#9AA0A8;font-size:13px}
 @media(max-width:900px){.kin{grid-template-columns:1fr!important;min-height:0!important}.kt{padding-bottom:0}.kstage{padding-left:0;margin-top:8px}.kphone{width:56%;left:-6px}.monleg{height:30px}.scx{grid-template-columns:1fr}.scapps{display:flex;overflow:auto;max-height:none}.scapps button{width:auto;white-space:nowrap}.scq{width:120px}.scrows td:first-child{width:auto}}
 .beta{display:inline-block;margin-left:.45em;padding:.12em .55em;border-radius:99px;background:#F4B63F;color:#1a1300;font-size:12px;font-weight:600;line-height:1.5;font-style:normal;letter-spacing:0;vertical-align:middle;white-space:nowrap}h1 .beta{font-size:14px}h2 .beta{font-size:13px}
 .scql{margin-left:auto;font-size:14px;font-weight:500;color:var(--mute)}.scql+.scq{margin-left:0;min-height:44px}
@@ -90,6 +90,38 @@ kbd{display:inline-block;min-width:26px;text-align:center;font:500 13px/1 'Noto 
 .scapps button{min-height:44px}.crumb a{min-width:44px;justify-content:center}.navt{display:none;margin-left:auto;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;font-size:14px;font-weight:500;color:inherit;cursor:pointer}.navt:focus-visible{outline:3px solid #2F6BFF;outline-offset:2px}
 .kintro p,.kband p,.lead,.swhead p{max-width:68ch}.kintro p,.swhead p{margin-left:auto;margin-right:auto}
 @media(max-width:900px){.nav{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}.navt{display:inline-flex}.nav .lang{margin-left:0}.nav nav{display:none;order:9;width:100%;flex-direction:column;gap:0;overflow:visible;margin:0;padding:8px 0}.nav.open nav{display:flex}.nav nav a{width:100%;padding:0 12px;font-size:16px}.nav nav a[href="#download"]{margin-left:0}.schead{flex-wrap:wrap}.scql{margin-left:0}}
+
+:root{--ink:#12162B;--blue:#2458D6;--amber:#F4B63F;--tile:#EEF0F4;--line:#DDE1E8;--mute:#565C6B}
+.khero{background:#E6EAF0}
+.kin{grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important;min-height:0!important;padding:72px 24px!important;gap:56px;align-items:center!important}
+.kt{padding-bottom:0}.kt h1{font-size:48px;line-height:1.2;letter-spacing:-.02em}.kt p{font-size:18px;line-height:1.6;color:var(--mute);margin:20px 0 32px;max-width:30em}
+.pad{min-width:0}.padscr{display:grid;grid-template-columns:88px 1fr;gap:8px;background:linear-gradient(135deg,#1B6E78 0%,#22335C 48%,#5B2F7A 100%);border:8px solid #0B0D12;border-radius:24px;padding:12px;aspect-ratio:1544/760}
+.padrail{display:flex;flex-direction:column;gap:8px}.padrail button{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);color:#fff;font-size:13px;font-weight:500;text-align:center}
+.padrail button[aria-selected=true]{background:#fff;color:var(--ink);border-color:#fff}
+.padgrid{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(3,1fr);gap:8px;min-width:0}
+.padgrid button{all:unset;box-sizing:border-box;cursor:pointer;position:relative;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#fff;font-size:14px;font-weight:500;line-height:1.25;padding:8px;display:flex;align-items:flex-end;min-width:0;overflow:hidden;overflow-wrap:anywhere;transition:transform .1s ease-out,background-color .1s ease-out}
+.padgrid button::before{content:'';position:absolute;left:8px;top:8px;width:22%;max-width:24px;aspect-ratio:1;border-radius:6px;background:var(--c,#3B82F6)}
+.padgrid button:active,.padgrid button.hit{transform:scale(.95);background:rgba(255,255,255,.24)}
+.padgrid button:focus-visible,.padrail button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.padout{margin:16px 4px 0;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:15px;color:var(--mute)}
+.padout b{color:var(--ink)}.padout span{display:inline-flex;align-items:center;gap:4px}.padout kbd{font:inherit;font-size:13px;font-weight:500;color:var(--ink);background:#fff;border:1px solid #C9CFD9;border-bottom-width:2px;border-radius:6px;padding:2px 8px;min-width:12px;text-align:center}
+.kintro,.swhead,.kdl{text-align:left}.kintro{max-width:1240px}.swhead{max-width:1240px;margin:0 auto 44px}.kintro p,.swhead p{margin-left:0;margin-right:0}.chips,.ktiles{justify-content:flex-start}.chips li:first-child{padding-left:0}
+.btn{background:var(--ink);border-radius:8px}.btn:hover{background:var(--blue)}
+.nav nav a[href="#download"]{background:var(--amber);color:#1a1300}
+@media(max-width:900px){.kin{grid-template-columns:1fr!important;padding:40px 16px!important;gap:32px}.kt h1{font-size:34px}.padscr{grid-template-columns:1fr;border-width:6px;padding:8px;aspect-ratio:auto}.padrail{flex-direction:row}.padrail button{min-height:44px}.padgrid{grid-auto-rows:64px;grid-template-rows:none}.padgrid button{font-size:12px;padding:6px}}
+@media(min-width:1180px){
+ body{padding-left:216px}
+ header.nav{position:fixed;left:0;top:0;bottom:0;width:216px;box-sizing:border-box;flex-direction:column;align-items:stretch;gap:8px;padding:20px 12px;background:var(--ink);color:#fff;border:0;border-right:1px solid #0B0D12;overflow:auto}
+ .nav .logo{color:#fff;padding:0 8px 12px}
+ .nav nav{flex-direction:column;gap:8px;margin:0;overflow:visible}
+ .nav nav a{color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:0 12px;font-size:14px;width:auto;margin:0!important}
+ .nav nav a:hover{background:rgba(255,255,255,.16)}
+ .nav nav a.on{background:#fff;color:var(--ink);border-color:#fff}
+ .nav nav a[href="#download"]{background:var(--amber);color:#1a1300;border-color:var(--amber)}
+ .nav .lang{margin:auto 0 0;align-self:flex-start;border-color:rgba(255,255,255,.25)}.nav .lang a{opacity:.7}.nav .lang a.cur{background:#fff;color:var(--ink)}
+ .kpanel{width:auto;margin:44px 24px 0}
+ footer{padding:24px}
+}
 </style></head><body class="k">
 <header class="nav"><a class="logo" href="#home"><svg class="mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="JK Deck" xmlns:c2pa="http://c2pa.org/manifest"><rect x="4" y="9" width="56" height="53" rx="14" fill="#173C96"/>
 <rect x="4" y="2" width="56" height="53" rx="14" fill="#2458D6"/>
@@ -101,16 +133,7 @@ kbd{display:inline-block;min-width:26px;text-align:center;font:500 13px/1 'Noto 
 <rect x="26.500" y="37.500" width="10" height="10" rx="3.200" fill="#FFFFFF"/>
 <rect x="40.500" y="37.500" width="10.500" height="10" rx="3.200" fill="#FFFFFF"/></svg><span>JK Deck</span></a><button class="navt" type="button" aria-expanded="false" aria-controls="navm">메뉴</button><nav id="navm"><a href="#buttons">버튼</a><a href="#layout">화면 구성</a><a href="#widgets">위젯</a><a href="#media">음악과 액자</a><a href="#connect">연결</a><a href="#voice">음성<em class="beta">테스트 중</em></a><a href="#install">설치 방법</a><a href="#download">다운로드</a><a href="#contact">협업 문의</a></nav><span class="lang" aria-label="Language"><a data-f="./" href="./" class="cur">KOR</a><a data-f="en.html" href="en.html">ENG</a></span></header>
 <main><section class="page" id="p-home">
-<div class="khero"><div class="kin"><div class="kt"><svg class="mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="JK Deck" xmlns:c2pa="http://c2pa.org/manifest"><rect x="4" y="9" width="56" height="53" rx="14" fill="#173C96"/>
-<rect x="4" y="2" width="56" height="53" rx="14" fill="#2458D6"/>
-<rect x="4" y="2" width="56" height="26" rx="14" fill="#FFFFFF" opacity=".12"/>
-<rect x="13" y="10" width="23.500" height="23.500" rx="5" fill="#F4B63F"/>
-<rect x="40.500" y="10" width="10.500" height="10" rx="3.200" fill="#FFFFFF"/>
-<rect x="40.500" y="23.500" width="10.500" height="10" rx="3.200" fill="#FFFFFF"/>
-<rect x="13" y="37.500" width="10.500" height="10" rx="3.200" fill="#FFFFFF"/>
-<rect x="26.500" y="37.500" width="10" height="10" rx="3.200" fill="#FFFFFF"/>
-<rect x="40.500" y="37.500" width="10.500" height="10" rx="3.200" fill="#FFFFFF"/></svg><h1>JK DECK</h1><p>안 쓰는 폰이 책상 위 컨트롤 패드로</p><a class="btn" href="#download">JK Deck 받기</a></div>
-<div class="kstage" aria-label="컴퓨터의 JK Deck 프로그램과 폰 화면"><div class="mon"><img src="img/pc_edit.jpg" width="1600" height="900" alt="컴퓨터에서 버튼을 편집하는 JK Deck 프로그램"></div><div class="monleg"></div><div class="monfoot"></div><figure class="kphone"><img src="img/cap_main.jpg" width="1544" height="720" alt="같은 버튼이 놓인 폰 화면"></figure></div></div></div>
+<div class="khero"><div class="kin"><div class="kt"><h1>안 쓰는 폰이<br>책상 위 컨트롤 패드로</h1><p>폰 화면의 버튼으로 Windows와 Mac을 조작합니다. 옆의 패드를 눌러 보세요.</p><a class="btn" href="#download">JK Deck 받기</a></div><div class="pad" role="group" aria-label="눌러 볼 수 있는 JK Deck 패드"><div class="padscr"><div class="padrail" role="tablist"></div><div class="padgrid"></div></div><p class="padout" aria-live="polite">버튼을 누르면 컴퓨터가 받는 키가 여기에 나옵니다.</p></div></div></div>
 <div class="kintro"><h2>컨트롤을 내 방식대로</h2><p>JK Deck은 안드로이드 폰에 버튼과 위젯을 올려 Windows와 Mac을 조작하는 프로그램입니다. 단축키, 프로그램 실행, 문구 붙여넣기, 음악, 시계와 컴퓨터 상태를 한 화면에 모읍니다.</p>
 <div class="kpanel"><div class="ktiles"><img src="img/t_bigclock.jpg" width="484" height="222" alt="시계 위젯"><img src="img/t_weather.jpg" width="484" height="222" alt="날씨 위젯"><img src="img/t_music.jpg" width="484" height="222" alt="음악 위젯"><img src="img/t_cpu.jpg" width="256" height="218" alt="CPU 위젯"><img src="img/t_ram.jpg" width="256" height="218" alt="RAM 위젯"><img src="img/t_battery.jpg" width="256" height="218" alt="배터리 위젯"><img src="img/t_knob.jpg" width="320" height="222" alt="볼륨 노브 위젯"><img src="img/t_timer5.jpg" width="256" height="222" alt="타이머 위젯"><img src="img/t_focus.jpg" width="256" height="222" alt="집중 타이머 위젯"><img src="img/t_stopwatch.jpg" width="256" height="222" alt="스톱워치 위젯"><img src="img/t_counter.jpg" width="256" height="222" alt="카운터 위젯"><img src="img/t_date.jpg" width="256" height="218" alt="날짜 위젯"></div></div><p class="sall"><a class="more" href="#widgets" data-wall="1">위젯 59가지 전체 보기</a></p></div>
 <div class="kintro"><h2>핵심 기능</h2><p>버튼 하나부터 대시보드 한 장까지, 필요한 만큼만 골라 씁니다.</p></div>
@@ -164,4 +187,16 @@ function step(t){requestAnimationFrame(step);var dt=Math.min(50,t-last);last=t;i
 if(pos<0)pos=s.scrollLeft;pos+=dir*dt*0.04;if(pos>=max){pos=max;dir=-1}else if(pos<=0){pos=0;dir=1}
 s.scrollTo({left:pos,behavior:'instant'})}
 requestAnimationFrame(step)});
-</script><script>document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('data-f')+location.hash})});</script><script>(function(){var n=document.querySelector('header.nav'),b=n.querySelector('.navt');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});n.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}})})();</script></body></html>
+</script><script>document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('data-f')+location.hash})});</script><script>(function(){var n=document.querySelector('header.nav'),b=n.querySelector('.navt');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});n.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}})})();</script><script>(function(){var lib=JSON.parse(document.getElementById('scdata').textContent),L={"main": "메인", "apps": ["엑셀", "PPT", "워드"], "go": "「%s」 페이지로 넘어갑니다.", "media": "미디어 키", "idle": "버튼을 누르면 컴퓨터가 받는 키가 여기에 나옵니다."},MAIN=[["복사", "ctrl+c", "command+c", "#3B82F6"], ["붙여넣기", "ctrl+v", "command+v", "#3B82F6"], ["실행 취소", "ctrl+z", "command+z", "#64748B"], ["화면 캡처", "win+shift+s", "command+shift+4", "#8B5CF6"], ["화면 잠금", "win+l", "ctrl+command+q", "#EF4444"], ["재생/정지", "playpause", "playpause", "#22C55E"], ["볼륨 −", "volumedown", "volumedown", "#22C55E"], ["볼륨 +", "volumeup", "volumeup", "#22C55E"], ["음소거", "volumemute", "volumemute", "#22C55E"], ["저장", "ctrl+s", "command+s", "#F59E0B"], ["앱 전환", "alt+tab", "command+tab", "#64748B"], ["창 닫기", "alt+f4", "command+w", "#EF4444"]];
+var rail=document.querySelector('.padrail'),grid=document.querySelector('.padgrid'),out=document.querySelector('.padout');if(!rail)return;
+var WIN={ctrl:'Ctrl',shift:'Shift',alt:'Alt',win:'Win',enter:'Enter',esc:'Esc',tab:'Tab',space:'Space',delete:'Del',backspace:'⌫',up:'↑',down:'↓',left:'←',right:'→',comma:',',period:'.',pageup:'PgUp',pagedown:'PgDn',playpause:'⏯',volumeup:'🔊+',volumedown:'🔉−',volumemute:'🔇'};
+var MAC=Object.assign({},WIN,{command:'⌘',option:'⌥',shift:'⇧',ctrl:'⌃',enter:'↩',delete:'⌦'});
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function keys(v,m){if(!v||v==='-')return '–';return v.split(/\s*,\s*/)[0].split('+').map(function(k){k=k.trim();var t=m[k.toLowerCase()]||(k.length===1?k.toUpperCase():k.charAt(0).toUpperCase()+k.slice(1));return '<kbd>'+esc(t)+'</kbd>'}).join('')}
+var pages=[{name:L.main,items:MAIN.map(function(x){return {n:x[0],w:x[1],m:x[2],c:x[3]}})}];
+L.apps.forEach(function(nm){var a=lib.filter(function(x){return x.name===nm})[0];if(!a)return;pages.push({name:nm,items:a.items.slice(0,15).map(function(x){return {n:x[0],w:x[1],m:x[2],c:a.color}})});pages[0].items.push({n:nm,page:pages.length-1,c:a.color})});
+function show(pi){rail.innerHTML='';pages.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===pi);b.textContent=p.name;b.onclick=function(){show(i);out.textContent=L.go.replace('%s',p.name)};rail.appendChild(b)});
+ grid.innerHTML='';pages[pi].items.forEach(function(it){var b=document.createElement('button');b.type='button';b.style.setProperty('--c',it.c);b.textContent=it.n;b.onclick=function(){b.classList.add('hit');setTimeout(function(){b.classList.remove('hit')},150);
+  if(it.page!=null){show(it.page);out.textContent=L.go.replace('%s',it.n);return}
+  out.innerHTML='<b>'+esc(it.n)+'</b><span>Windows '+keys(it.w,WIN)+'</span><span>Mac '+keys(it.m,MAC)+'</span>'};grid.appendChild(b)})}
+show(0)})();</script></body></html>
